@@ -1,0 +1,10 @@
+{
+  "name": "clicky-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pixel/interaction clone of the heyclicky.com landing page (static HTML/CSS/JS).",
+  "scripts": {
+    "start": "node server.js 3000",
+    "dev": "node server.js 3000"
+  }
+}

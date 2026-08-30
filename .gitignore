@@ -1,0 +1,11 @@
+# Vercel link (contains this account's project/org ids — not needed to build or run)
+.vercel
+
+# OS / editor
+.DS_Store
+*.swp
+
+# deps & logs (this project has no runtime dependencies)
+node_modules/
+*.log
+nohup.out

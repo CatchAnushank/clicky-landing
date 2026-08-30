@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Disallow: /new
+Disallow: /api/
+
+Host: https://clicky-landing-beta.vercel.app
+Sitemap: https://clicky-landing-beta.vercel.app/sitemap.xml
